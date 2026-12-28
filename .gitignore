@@ -1,3 +1,19 @@
 *.txt
 _Archive - Combined Draft Prompts/
 **/_Archive*/**
+
+# Local-Only Visual Inspection Reports (NEVER upload/push to GitHub)
+# Applies to both Root Master Atlases and ALL per-folder visual atlases/catalogs
+/index.html
+/local_atlas.html
+/master_atlas_data.js
+/agent_image_index.sqlite
+/AGENT_IMAGE_GUIDE.md
+/_folder_manifests/
+**/index.html
+**/local_atlas.html
+**/*_atlas.html
+**/*_visual_audit*.json
+**/README.md
+!/README.md
+!qbank/**/*.html
